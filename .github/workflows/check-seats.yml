@@ -2,7 +2,7 @@ name: Check CMSC330 seats
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes (GitHub may run it a few minutes late)
+    - cron: "7,22,37,52 * * * *"   # every 15 minutes (GitHub may run it a few minutes late)
   workflow_dispatch:          # lets you hit "Run workflow" by hand to test it
 
 permissions:
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Check Testudo
         env:
